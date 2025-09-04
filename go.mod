@@ -1,4 +1,4 @@
-module github.com/kr0106686/pkg/gormx
+module github.com/kr0106686/gormx
 
 go 1.25.0
 

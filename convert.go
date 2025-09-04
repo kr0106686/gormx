@@ -1,7 +1,7 @@
 package gormx
 
 import (
-	"github.com/kr0106686/pkg/gormx/entity/v1"
+	"github.com/kr0106686/gormx/entity/v1"
 	timestamppb "google.golang.org/protobuf/types/known/timestamppb"
 	"gorm.io/gorm"
 )
